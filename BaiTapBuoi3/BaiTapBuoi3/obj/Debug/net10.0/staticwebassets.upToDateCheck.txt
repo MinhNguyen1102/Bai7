@@ -1,0 +1,6 @@
+wwwroot\css\site.css
+wwwroot\favicon.ico
+wwwroot\js\site.js
+D:\CMC\.vscode\BaiTapBuoi3\BaiTapBuoi3\wwwroot\favicon.ico
+D:\CMC\.vscode\BaiTapBuoi3\BaiTapBuoi3\wwwroot\js\site.js
+D:\CMC\.vscode\BaiTapBuoi3\BaiTapBuoi3\wwwroot\css\site.css
